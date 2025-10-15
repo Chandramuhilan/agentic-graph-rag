@@ -1,0 +1,33 @@
+import './globals.css';
+import type { Metadata } from 'next';
+import { Inter } from 'next/font/google';
+
+const inter = Inter({ subsets: ['latin'] });
+
+export const metadata: Metadata = {
+  title: 'Agentic Graph RAG',
+  description: 'AI-powered knowledge graph construction and intelligent retrieval service',
+  keywords: ['AI', 'Knowledge Graph', 'RAG', 'Document Processing', 'Semantic Search'],
+  authors: [{ name: 'Agentic Graph RAG Team' }],
+};
+
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="en" className="h-full bg-gray-50">
+      <body className={`${inter.className} h-full`}>
+        <div className="min-h-full">
+          {children}
+        </div>
+      </body>
+    </html>
+  );
+}

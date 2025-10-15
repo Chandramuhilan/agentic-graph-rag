@@ -764,28 +764,12 @@ pytest --cov=app --cov-report=html tests/
 
 ---
 
-## 🤝 Contributing
-
-We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for:
-- Code style guidelines
-- Development workflow
-- Pull request process
-- Testing requirements
-
----
-
 ## 📞 Support
 
 - **Documentation**: See [ARCHITECTURE.md](ARCHITECTURE.md)
 - **Issues**: GitHub Issues
 - **API Docs**: http://localhost:8000/docs (when running)
 - **Monitoring**: http://localhost:3001 (Grafana, admin/admin)
-
----
-
-## 📄 License
-
-MIT License - See [LICENSE](LICENSE) file for details
 
 ---
 
@@ -809,12 +793,6 @@ MIT License - See [LICENSE](LICENSE) file for details
 - [ ] GraphQL API
 - [ ] Mobile app
 
-### Roadmap
-- [ ] Additional graph databases (TigerGraph, ArangoDB)
-- [ ] More embedding models (Cohere, Voyage)
-- [ ] Alternative LLMs (Claude, Llama)
-- [ ] Export/import ontologies
-- [ ] Graph ML integration
 
 ---
 
